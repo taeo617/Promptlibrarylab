@@ -60,81 +60,81 @@ let userProfiles = {};
 // Default profiles from foundfoundedmeet
 const FF_MEMBERS = {
   // 김태영 (TY)
-  "TY": { name: "김태영", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_taeyoung.png" },
-  "김태영": { name: "김태영", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_taeyoung.png" },
-  "태영": { name: "김태영", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_taeyoung.png" },
+  "TY": { name: "김태영", role: "디자이너", img: "avatar_taeyoung.png" },
+  "김태영": { name: "김태영", role: "디자이너", img: "avatar_taeyoung.png" },
+  "태영": { name: "김태영", role: "디자이너", img: "avatar_taeyoung.png" },
 
   // 곽진우 (JW)
-  "JW": { name: "곽진우", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_jinwoo.png" },
-  "곽진우": { name: "곽진우", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_jinwoo.png" },
-  "진우": { name: "곽진우", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_jinwoo.png" },
+  "JW": { name: "곽진우", role: "디자이너", img: "avatar_jinwoo.png" },
+  "곽진우": { name: "곽진우", role: "디자이너", img: "avatar_jinwoo.png" },
+  "진우": { name: "곽진우", role: "디자이너", img: "avatar_jinwoo.png" },
 
   // 권다은 (DE)
-  "DE": { name: "권다은", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_daeun.png" },
-  "권다은": { name: "권다은", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_daeun.png" },
-  "다은": { name: "권다은", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_daeun.png" },
+  "DE": { name: "권다은", role: "디자이너", img: "avatar_daeun.png" },
+  "권다은": { name: "권다은", role: "디자이너", img: "avatar_daeun.png" },
+  "다은": { name: "권다은", role: "디자이너", img: "avatar_daeun.png" },
 
   // 남경선 (KS)
-  "KS": { name: "남경선", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_kyungsun.png" },
-  "남경선": { name: "남경선", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_kyungsun.png" },
-  "경선": { name: "남경선", role: "디자이너", team: "파운드/파운디드 ID", img: "avatar_kyungsun.png" },
+  "KS": { name: "남경선", role: "디자이너", img: "avatar_kyungsun.png" },
+  "남경선": { name: "남경선", role: "디자이너", img: "avatar_kyungsun.png" },
+  "경선": { name: "남경선", role: "디자이너", img: "avatar_kyungsun.png" },
 
   // 신유진 (YJ)
-  "YJ": { name: "신유진", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_yujin.png" },
-  "신유진": { name: "신유진", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_yujin.png" },
-  "유진": { name: "신유진", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_yujin.png" },
+  "YJ": { name: "신유진", role: "시니어 디자이너", img: "avatar_yujin.png" },
+  "신유진": { name: "신유진", role: "시니어 디자이너", img: "avatar_yujin.png" },
+  "유진": { name: "신유진", role: "시니어 디자이너", img: "avatar_yujin.png" },
 
   // 신준범 (JB)
-  "JB": { name: "신준범", role: "프리랜서 디자이너", team: "파운드/파운디드 ID", img: "avatar_junbeom.png" },
-  "신준범": { name: "신준범", role: "프리랜서 디자이너", team: "파운드/파운디드 ID", img: "avatar_junbeom.png" },
-  "준범": { name: "신준범", role: "프리랜서 디자이너", team: "파운드/파운디드 ID", img: "avatar_junbeom.png" },
+  "JB": { name: "신준범", role: "프리랜서 디자이너", img: "avatar_junbeom.png" },
+  "신준범": { name: "신준범", role: "프리랜서 디자이너", img: "avatar_junbeom.png" },
+  "준범": { name: "신준범", role: "프리랜서 디자이너", img: "avatar_junbeom.png" },
 
   // 신현열 (HY)
-  "HY": { name: "신현열", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_hyunyeol.png" },
-  "신현열": { name: "신현열", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_hyunyeol.png" },
-  "현열": { name: "신현열", role: "시니어 디자이너", team: "파운드/파운디드 ID", img: "avatar_hyunyeol.png" },
+  "HY": { name: "신현열", role: "시니어 디자이너", img: "avatar_hyunyeol.png" },
+  "신현열": { name: "신현열", role: "시니어 디자이너", img: "avatar_hyunyeol.png" },
+  "현열": { name: "신현열", role: "시니어 디자이너", img: "avatar_hyunyeol.png" },
 
   // 윤정수 (JS)
-  "JS": { name: "윤정수", role: "인턴", team: "파운드/파운디드 ID", img: "avatar_jungsoo.png" },
-  "윤정수": { name: "윤정수", role: "인턴", team: "파운드/파운디드 ID", img: "avatar_jungsoo.png" },
-  "정수": { name: "윤정수", role: "인턴", team: "파운드/파운디드 ID", img: "avatar_jungsoo.png" },
+  "JS": { name: "윤정수", role: "인턴", img: "avatar_jungsoo.png" },
+  "윤정수": { name: "윤정수", role: "인턴", img: "avatar_jungsoo.png" },
+  "정수": { name: "윤정수", role: "인턴", img: "avatar_jungsoo.png" },
 
   // 송규호 (GH)
-  "GH": { name: "송규호", role: "디렉터", team: "파운드/파운디드 ID", img: "avatar_gyuho.png" },
-  "송규호": { name: "송규호", role: "디렉터", team: "파운드/파운디드 ID", img: "avatar_gyuho.png" },
-  "규호": { name: "송규호", role: "디렉터", team: "파운드/파운디드 ID", img: "avatar_gyuho.png" },
+  "GH": { name: "송규호", role: "디렉터", img: "avatar_gyuho.png" },
+  "송규호": { name: "송규호", role: "디렉터", img: "avatar_gyuho.png" },
+  "규호": { name: "송규호", role: "디렉터", img: "avatar_gyuho.png" },
 
   // 김도영 (DY)
-  "DY": { name: "김도영", role: "인턴", team: "파운드/파운디드 VD", img: "avatar_doyoung.png" },
-  "김도영": { name: "김도영", role: "인턴", team: "파운드/파운디드 VD", img: "avatar_doyoung.png" },
-  "도영": { name: "김도영", role: "인턴", team: "파운드/파운디드 VD", img: "avatar_doyoung.png" },
+  "DY": { name: "김도영", role: "인턴", img: "avatar_doyoung.png" },
+  "김도영": { name: "김도영", role: "인턴", img: "avatar_doyoung.png" },
+  "도영": { name: "김도영", role: "인턴", img: "avatar_doyoung.png" },
 
   // 안혜경 (HK)
-  "HK": { name: "안혜경", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_hyekyung.png" },
-  "안혜경": { name: "안혜경", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_hyekyung.png" },
-  "혜경": { name: "안혜경", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_hyekyung.png" },
+  "HK": { name: "안혜경", role: "디자이너", img: "avatar_hyekyung.png" },
+  "안혜경": { name: "안혜경", role: "디자이너", img: "avatar_hyekyung.png" },
+  "혜경": { name: "안혜경", role: "디자이너", img: "avatar_hyekyung.png" },
 
   // 여지민 (JM)
-  "JM": { name: "여지민", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_jimin.png" },
-  "여지민": { name: "여지민", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_jimin.png" },
-  "지민": { name: "여지민", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_jimin.png" },
+  "JM": { name: "여지민", role: "디자이너", img: "avatar_jimin.png" },
+  "여지민": { name: "여지민", role: "디자이너", img: "avatar_jimin.png" },
+  "지민": { name: "여지민", role: "디자이너", img: "avatar_jimin.png" },
 
   // 안수현 (SH)
-  "SH": { name: "안수현", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_suhyun.png" },
-  "안수현": { name: "안수현", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_suhyun.png" },
-  "수현": { name: "안수현", role: "디자이너", team: "파운드/파운디드 VD", img: "avatar_suhyun.png" },
+  "SH": { name: "안수현", role: "디자이너", img: "avatar_suhyun.png" },
+  "안수현": { name: "안수현", role: "디자이너", img: "avatar_suhyun.png" },
+  "수현": { name: "안수현", role: "디자이너", img: "avatar_suhyun.png" },
 
   // oxo (OX)
-  "OX": { name: "oxo", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_oxo.png" },
-  "oxo": { name: "oxo", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_oxo.png" },
-  "OXO": { name: "oxo", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_oxo.png" },
+  "OX": { name: "oxo", role: "디렉터", img: "avatar_oxo.png" },
+  "oxo": { name: "oxo", role: "디렉터", img: "avatar_oxo.png" },
+  "OXO": { name: "oxo", role: "디렉터", img: "avatar_oxo.png" },
 
   // 김준구 (avatar_jungoo.png)
-  "JG": { name: "김준구", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_jungoo.png" },
-  "김준구": { name: "김준구", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_jungoo.png" },
-  "준구": { name: "김준구", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_jungoo.png" },
-  "JUNGOO": { name: "김준구", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_jungoo.png" },
-  "jungoo": { name: "김준구", role: "디렉터", team: "파운드/파운디드 VD", img: "avatar_jungoo.png" }
+  "JG": { name: "김준구", role: "디렉터", img: "avatar_jungoo.png" },
+  "김준구": { name: "김준구", role: "디렉터", img: "avatar_jungoo.png" },
+  "준구": { name: "김준구", role: "디렉터", img: "avatar_jungoo.png" },
+  "JUNGOO": { name: "김준구", role: "디렉터", img: "avatar_jungoo.png" },
+  "jungoo": { name: "김준구", role: "디렉터", img: "avatar_jungoo.png" }
 };
 
 function getUserDisplay(initials) {
@@ -160,7 +160,6 @@ function getUserDisplay(initials) {
             <span class="user-display-name">${ff.name}</span>
             <span class="user-display-role">${ff.role}</span>
           </div>
-          <div class="user-display-team">${ff.team}</div>
         </div>
       </div>
     `;
@@ -860,17 +859,18 @@ profileInput.addEventListener('change', function(e) {
 });
 
 const usermgmtRegisteredList = document.getElementById('usermgmt-registered-list');
-const usermgmtStaffList = document.getElementById('usermgmt-staff-list');
 const usermgmtBackBtn = document.getElementById('usermgmt-back-btn');
 const dropdownUsermgmtBtn = document.getElementById('dropdown-usermgmt-btn');
 
 let userMgmtListenerUnsubscribe = null;
 
+// 기수 표시 (등록된 일반 회원 중 기수가 있는 멤버)
+const USER_COHORTS = { '영재': '1기', '강현': '1기' };
+
 function renderUserMgmtPage() {
   if (!isLoggedIn || !isAdmin) return;
   
   usermgmtRegisteredList.innerHTML = '<div style="text-align:center; padding:20px; color:#888;">로딩 중...</div>';
-  usermgmtStaffList.innerHTML = '';
   
   // 1. Render Registered Users list in real-time
   if (userMgmtListenerUnsubscribe) {
@@ -906,7 +906,7 @@ function renderUserMgmtPage() {
               ${u.id}
               ${statusText}
             </div>
-            <div style="font-size:12px; color:#888; margin-top:2px;">일반 가입 계정</div>
+            <div style="font-size:12px; color:#888; margin-top:2px;">${USER_COHORTS[u.id] || '일반 가입 계정'}</div>
           </div>
         </div>
         <div style="display:flex; gap:6px;">
@@ -942,74 +942,6 @@ function renderUserMgmtPage() {
   }, (err) => {
     console.error(err);
     usermgmtRegisteredList.innerHTML = '<div style="text-align:center; padding:20px; color:#ff3b30;">데이터 로드 오류</div>';
-  });
-
-  // 2. Render unique FF_MEMBERS staff list
-  const uniqueStaff = [];
-  const seenNames = new Set();
-  for (const key in FF_MEMBERS) {
-    const staff = FF_MEMBERS[key];
-    if (!seenNames.has(staff.name)) {
-      seenNames.add(staff.name);
-      // Find representative initials key
-      const initials = Object.keys(FF_MEMBERS).find(k => FF_MEMBERS[k].name === staff.name && k === k.toUpperCase() && k.length <= 3) || key;
-      uniqueStaff.push({
-        id: initials,
-        name: staff.name,
-        role: staff.role,
-        team: staff.team,
-        img: staff.img
-      });
-    }
-  }
-
-  // Sort uniqueStaff by Role, then Team, then Name
-  const roleOrder = { "디렉터": 1, "시니어 디자이너": 2, "디자이너": 3, "프리랜서 디자이너": 4, "인턴": 5 };
-  const teamOrder = { "파운드/파운디드 ID": 1, "파운드/파운디드 VD": 2 };
-  
-  uniqueStaff.sort((a, b) => {
-    const roleA = roleOrder[a.role] || 99;
-    const roleB = roleOrder[b.role] || 99;
-    if (roleA !== roleB) return roleA - roleB;
-    
-    const teamA = teamOrder[a.team] || 99;
-    const teamB = teamOrder[b.team] || 99;
-    if (teamA !== teamB) return teamA - teamB;
-    
-    return a.name.localeCompare(b.name, 'ko');
-  });
-
-  uniqueStaff.forEach(s => {
-    const div = document.createElement('div');
-    div.style.display = 'flex';
-    div.style.alignItems = 'center';
-    div.style.justifyContent = 'space-between';
-    div.style.padding = '12px 16px';
-    div.style.background = '#f9f9fb';
-    div.style.borderRadius = 'var(--r-md)';
-    div.style.border = '1px solid rgba(0,0,0,0.03)';
-    
-    const avatarSrc = s.img ? s.img : '';
-    const avatarHtml = avatarSrc 
-      ? `<img src="${avatarSrc}" style="width:36px; height:36px; border-radius:50%; object-fit:cover; box-shadow: 0 1px 3px rgba(0,0,0,0.1);" />`
-      : `<div style="width:36px; height:36px; border-radius:50%; background:#eaeaea; display:flex; align-items:center; justify-content:center; font-weight:700; color:#888; font-size:13px;">${s.id}</div>`;
-
-    div.innerHTML = `
-      <div style="display:flex; align-items:center; gap:12px;">
-        ${avatarHtml}
-        <div>
-          <div style="font-weight:700; font-size:14px; color:var(--color-ink); display:flex; align-items:center; gap:6px;">
-            ${s.name} <span style="font-size:11px; font-weight:500; color:#888;">(${s.id})</span>
-            <span style="color:#34c759; font-size:11px; font-weight:700; padding:1px 6px; background:rgba(52,199,89,0.1); border-radius:10px;">${s.role === '디렉터' ? '대표' : '직원'}</span>
-          </div>
-          <div style="font-size:12px; color:#888; margin-top:2px;">${s.team} · ${s.role}</div>
-        </div>
-      </div>
-      <div style="font-size:12px; font-weight:600; color:#888; padding-right:8px;">
-        비밀번호: 373737
-      </div>
-    `;
-    usermgmtStaffList.appendChild(div);
   });
 }
 
